@@ -1,8 +1,8 @@
 .container {
   background-color: bisque;
   padding: 20px;
-  width: 45%;
-  height: 80%;
+  width: 50%;
+  height: auto;
   margin: 0 auto;
   border: 5px solid #ff0000;
 }
@@ -30,8 +30,8 @@
   padding: 15px;
   color: #666;
   margin-bottom: 20px;
-  overflow: scroll;
-  width: 70%;
+  overflow: auto;
+  width: 60%;
   height: 100px;
   margin: 0 auto;
 }
