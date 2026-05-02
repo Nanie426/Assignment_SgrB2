@@ -1,0 +1,157 @@
+body {
+  max-width: 800px;
+  font-family: "Open Sans", Arial, sans-serif;
+  color: #454545;
+  font-size: 16px;
+  margin: 2em auto;
+  padding: 1em;
+}
+
+h1 {
+  display: block;
+  font-size: 32px;
+  font-weight: 800 !important;
+}
+
+h2 {
+  display: block;
+  font-size: 24px;
+  font-weight: 800 !important;
+}
+
+.wr {
+  color: rgb(192, 57, 43);
+  text-decoration-line: underline;
+}
+
+.four::before,
+.ff::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+}
+
+.four::before {
+  background-color: #444;
+}
+
+.ff::before {
+  background-color: #454545;
+}
+
+.four {
+  color: rgb(68, 68, 68);
+  font-weight: bold;
+}
+
+.ff {
+  color: rgb(69, 69, 69);
+  font-weight: bold;
+}
+
+.picture {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .picture {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .cat,
+  .text {
+    width: 100% !important;
+  }
+}
+
+.cat {
+  width: 50%;
+  margin-left: -20px;
+  margin-top: 30px;
+}
+
+.text {
+  width: 60%;
+}
+
+.cat img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+figcaption {
+  font-size: 11.2px;
+  color: rgb(69, 69, 69);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.quote {
+  position: relative;
+  margin-left: 0;
+  margin-bottom: 2em;
+  margin-top: 2em;
+  color: #456;
+}
+
+.quote::before {
+  font-family:
+    Times New Roman,
+    Times,
+    Arial;
+  color: #666;
+  content: open-quote;
+  font-size: 2.2em;
+  font-weight: 600;
+  float: left;
+  margin-top: 0;
+  margin-right: 0.2rem;
+  width: 1.2rem;
+}
+
+.quote span {
+  float: left;
+  margin-left: 1rem;
+  padding-top: 1rem;
+}
+
+.quote cite::before {
+  content: "- ";
+  margin-right: 1em;
+}
+cite {
+  display: block;
+  clear: both;
+  font-size: 0.6em;
+  margin-left: 2.4rem;
+  font-style: oblique;
+}
+
+.kopimi-link {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.kopimi-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.kopimi-link:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.1);
+}
